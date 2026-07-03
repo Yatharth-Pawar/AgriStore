@@ -1,0 +1,18 @@
+spring:
+  datasource:
+    url: ${DATABASE_URL}
+    username: ${DATABASE_USERNAME}
+    password: ${DATABASE_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+
+agristore:
+  notification:
+    sms-provider: ${SMS_PROVIDER:twilio}
+
+logging:
+  level:
+    com.agristore: WARN
+    root: WARN

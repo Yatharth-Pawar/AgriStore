@@ -1,0 +1,125 @@
+{
+  "brand": "अ‍ॅग्रीस्टोअर",
+  "tagline": "शेतकऱ्यांचा विश्वासू कृषी बाजार",
+  "nav": {
+    "shop": "खरेदी",
+    "categories": "श्रेणी",
+    "orders": "माझे ऑर्डर",
+    "cart": "कार्ट",
+    "admin": "अ‍ॅडमिन",
+    "delivery": "डिलिव्हरी",
+    "signIn": "साइन इन"
+  },
+  "hero": {
+    "eyebrow": "कृषी साहित्य, थेट घरी",
+    "title": "उत्तम कृषी उत्पादांनी अधिक उत्पादन",
+    "subtitle": "अस्सल कीटकनाशके, खते, बियाणे व अवजारे — भारतभर पिनकोडनुसार डिलिव्हरी.",
+    "cta": "उत्पादने पहा",
+    "secondaryCta": "श्रेणी पहा"
+  },
+  "sections": {
+    "featured": "निवडक उत्पादने",
+    "browseByCategory": "श्रेणीनुसार शोधा",
+    "why": "अ‍ॅग्रीस्टोअर का",
+    "whyItems": {
+      "authentic": "१००% अस्सल",
+      "authenticDesc": "थेट उत्पादकांकडून",
+      "delivery": "जलद डिलिव्हरी",
+      "deliveryDesc": "२०,०००+ पिनकोडवर",
+      "support": "कृषितज्ज्ञ मदत",
+      "supportDesc": "इंग्रजी, हिंदी, मराठीत बोला",
+      "prices": "शेतकरी दर",
+      "pricesDesc": "सोसायट्यांसाठी सवलत"
+    }
+  },
+  "product": {
+    "selectVariant": "आकार निवडा",
+    "addToCart": "कार्टमध्ये टाका",
+    "buyNow": "आत्ता खरेदी",
+    "inStock": "उपलब्ध",
+    "lowStock": "फक्त {{n}} शिल्लक",
+    "outOfStock": "उपलब्ध नाही",
+    "sku": "एसकेयू",
+    "description": "माहिती",
+    "reviews": "{{n}} पुनरावलोकने"
+  },
+  "cart": {
+    "title": "तुमची कार्ट",
+    "empty": "कार्ट रिकामी आहे",
+    "continueShopping": "खरेदी सुरू ठेवा",
+    "subtotal": "उप-एकूण",
+    "shipping": "शिपिंग",
+    "tax": "कर (जीएसटी ५%)",
+    "total": "एकूण",
+    "checkout": "चेकआउट",
+    "remove": "काढा",
+    "qty": "संख्या"
+  },
+  "checkout": {
+    "title": "चेकआउट",
+    "shippingAddress": "पत्ता",
+    "fullName": "पूर्ण नाव",
+    "phone": "फोन",
+    "line1": "पत्ता ओळ १",
+    "line2": "पत्ता ओळ २ (पर्यायी)",
+    "city": "शहर",
+    "state": "राज्य",
+    "pincode": "पिनकोड",
+    "checkPincode": "तपासा",
+    "serviceable": "या पिनकोडवर डिलिव्हरी",
+    "notServiceable": "क्षमस्व, इथे डिलिव्हरी नाही",
+    "paymentMethod": "पेमेंट पद्धत",
+    "cod": "कॅश ऑन डिलिव्हरी",
+    "razorpay": "रेझरपे",
+    "placeOrder": "ऑर्डर द्या",
+    "orderPlaced": "ऑर्डर झाले!",
+    "orderCode": "ऑर्डर कोड",
+    "downloadInvoice": "इनव्हॉइस डाउनलोड"
+  },
+  "orders": {
+    "title": "माझे ऑर्डर",
+    "code": "ऑर्डर",
+    "placedOn": "तारीख",
+    "status": "स्थिती",
+    "total": "एकूण",
+    "viewInvoice": "इनव्हॉइस",
+    "empty": "अद्याप ऑर्डर नाहीत"
+  },
+  "status": {
+    "PENDING": "प्रलंबित",
+    "CONFIRMED": "पुष्टी",
+    "PACKED": "पॅक",
+    "ASSIGNED": "नेमणूक",
+    "OUT_FOR_DELIVERY": "डिलिव्हरीसाठी",
+    "DELIVERED": "डिलिव्हर",
+    "CANCELLED": "रद्द"
+  },
+  "admin": {
+    "dashboard": "डॅशबोर्ड",
+    "products": "उत्पादने",
+    "orders": "ऑर्डर",
+    "inventory": "इन्व्हेंटरी",
+    "revenue": "उत्पन्न",
+    "ordersCount": "ऑर्डर",
+    "aov": "सरासरी ऑर्डर मूल्य",
+    "lowStock": "कमी स्टॉक",
+    "salesTrend": "विक्री — मागील ७ दिवस",
+    "topProducts": "अव्वल उत्पादने",
+    "assign": "डिलिव्हरी नेमा",
+    "exportExcel": "एक्सेल",
+    "exportPdf": "पीडीएफ"
+  },
+  "delivery": {
+    "title": "माझ्या डिलिव्हरी",
+    "empty": "नेमणूक नाही",
+    "markPicked": "पॅक",
+    "markOut": "डिलिव्हरीसाठी",
+    "markDelivered": "डिलिव्हर",
+    "customer": "ग्राहक",
+    "address": "पत्ता",
+    "openMap": "नकाशा",
+    "callCustomer": "कॉल करा"
+  },
+  "footer": { "rights": "सर्व हक्क राखीव." },
+  "common": { "loading": "लोड होत आहे…", "search": "उत्पादने शोधा", "language": "भाषा" }
+}

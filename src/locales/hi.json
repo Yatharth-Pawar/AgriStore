@@ -1,0 +1,125 @@
+{
+  "brand": "एग्रीस्टोर",
+  "tagline": "कृषि उत्पादों के लिए भारत का भरोसेमंद बाज़ार",
+  "nav": {
+    "shop": "खरीदारी",
+    "categories": "श्रेणियाँ",
+    "orders": "मेरे ऑर्डर",
+    "cart": "कार्ट",
+    "admin": "एडमिन",
+    "delivery": "डिलीवरी",
+    "signIn": "साइन इन"
+  },
+  "hero": {
+    "eyebrow": "कृषि सामग्री, घर तक",
+    "title": "प्रीमियम कृषि उत्पादों से अधिक उपज",
+    "subtitle": "असली कीटनाशक, उर्वरक, बीज और औज़ार — पूरे भारत में पिनकोड आधारित डिलीवरी।",
+    "cta": "उत्पाद देखें",
+    "secondaryCta": "श्रेणियाँ देखें"
+  },
+  "sections": {
+    "featured": "प्रमुख उत्पाद",
+    "browseByCategory": "श्रेणी के अनुसार खोजें",
+    "why": "एग्रीस्टोर क्यों",
+    "whyItems": {
+      "authentic": "100% असली",
+      "authenticDesc": "सीधे निर्माताओं से",
+      "delivery": "तेज़ डिलीवरी",
+      "deliveryDesc": "20,000+ पिनकोड पर उपलब्ध",
+      "support": "कृषि विशेषज्ञ सहायता",
+      "supportDesc": "अंग्रेज़ी, हिंदी, मराठी में बात करें",
+      "prices": "किसान मूल्य",
+      "pricesDesc": "सहकारी संस्थाओं के लिए छूट"
+    }
+  },
+  "product": {
+    "selectVariant": "आकार चुनें",
+    "addToCart": "कार्ट में जोड़ें",
+    "buyNow": "अभी खरीदें",
+    "inStock": "उपलब्ध",
+    "lowStock": "केवल {{n}} बचे",
+    "outOfStock": "स्टॉक में नहीं",
+    "sku": "एसकेयू",
+    "description": "विवरण",
+    "reviews": "{{n}} समीक्षाएँ"
+  },
+  "cart": {
+    "title": "आपकी कार्ट",
+    "empty": "कार्ट खाली है",
+    "continueShopping": "खरीदारी जारी रखें",
+    "subtotal": "उप-योग",
+    "shipping": "शिपिंग",
+    "tax": "कर (जीएसटी 5%)",
+    "total": "कुल",
+    "checkout": "चेकआउट",
+    "remove": "हटाएँ",
+    "qty": "मात्रा"
+  },
+  "checkout": {
+    "title": "चेकआउट",
+    "shippingAddress": "शिपिंग पता",
+    "fullName": "पूरा नाम",
+    "phone": "फ़ोन नंबर",
+    "line1": "पता पंक्ति 1",
+    "line2": "पता पंक्ति 2 (वैकल्पिक)",
+    "city": "शहर",
+    "state": "राज्य",
+    "pincode": "पिनकोड",
+    "checkPincode": "जाँचें",
+    "serviceable": "इस पिनकोड पर डिलीवरी उपलब्ध",
+    "notServiceable": "क्षमा करें, यहाँ डिलीवरी नहीं है",
+    "paymentMethod": "भुगतान का तरीक़ा",
+    "cod": "कैश ऑन डिलीवरी",
+    "razorpay": "रेज़रपे (कार्ड, यूपीआई, नेटबैंकिंग)",
+    "placeOrder": "ऑर्डर दें",
+    "orderPlaced": "ऑर्डर हो गया!",
+    "orderCode": "ऑर्डर कोड",
+    "downloadInvoice": "इनवॉइस डाउनलोड"
+  },
+  "orders": {
+    "title": "मेरे ऑर्डर",
+    "code": "ऑर्डर",
+    "placedOn": "दिनांक",
+    "status": "स्थिति",
+    "total": "कुल",
+    "viewInvoice": "इनवॉइस",
+    "empty": "कोई ऑर्डर नहीं"
+  },
+  "status": {
+    "PENDING": "लंबित",
+    "CONFIRMED": "पुष्ट",
+    "PACKED": "पैक",
+    "ASSIGNED": "असाइन",
+    "OUT_FOR_DELIVERY": "डिलीवरी के लिए",
+    "DELIVERED": "डिलीवर",
+    "CANCELLED": "रद्द"
+  },
+  "admin": {
+    "dashboard": "डैशबोर्ड",
+    "products": "उत्पाद",
+    "orders": "ऑर्डर",
+    "inventory": "इन्वेंटरी",
+    "revenue": "आय",
+    "ordersCount": "ऑर्डर",
+    "aov": "औसत ऑर्डर मूल्य",
+    "lowStock": "कम स्टॉक",
+    "salesTrend": "बिक्री — पिछले 7 दिन",
+    "topProducts": "शीर्ष उत्पाद",
+    "assign": "डिलीवरी असाइन",
+    "exportExcel": "एक्सेल",
+    "exportPdf": "पीडीएफ"
+  },
+  "delivery": {
+    "title": "मेरी डिलीवरी",
+    "empty": "कोई ऑर्डर असाइन नहीं",
+    "markPicked": "पैक चिह्नित",
+    "markOut": "डिलीवरी के लिए",
+    "markDelivered": "डिलीवर चिह्नित",
+    "customer": "ग्राहक",
+    "address": "पता",
+    "openMap": "मानचित्र खोलें",
+    "callCustomer": "ग्राहक को कॉल"
+  },
+  "footer": { "rights": "सर्वाधिकार सुरक्षित।" },
+  "common": { "loading": "लोड हो रहा है…", "search": "उत्पाद खोजें", "language": "भाषा" }
+}

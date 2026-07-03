@@ -1,0 +1,131 @@
+{
+  "brand": "AgriStore",
+  "tagline": "India's trusted marketplace for farm inputs",
+  "nav": {
+    "shop": "Shop",
+    "categories": "Categories",
+    "orders": "My Orders",
+    "cart": "Cart",
+    "admin": "Admin",
+    "delivery": "Delivery",
+    "signIn": "Sign in"
+  },
+  "hero": {
+    "eyebrow": "Farm inputs, delivered",
+    "title": "Grow more with premium agri-inputs",
+    "subtitle": "Genuine pesticides, fertilizers, seeds, and tools — with pincode-based delivery across India.",
+    "cta": "Shop products",
+    "secondaryCta": "Browse categories"
+  },
+  "sections": {
+    "featured": "Featured products",
+    "browseByCategory": "Browse by category",
+    "why": "Why AgriStore",
+    "whyItems": {
+      "authentic": "100% authentic",
+      "authenticDesc": "Sourced directly from manufacturers",
+      "delivery": "Fast delivery",
+      "deliveryDesc": "Serviceable to 20,000+ pincodes",
+      "support": "Agronomist support",
+      "supportDesc": "Talk to experts in English, Hindi, Marathi",
+      "prices": "Farmer prices",
+      "pricesDesc": "Bulk discounts for co-operatives"
+    }
+  },
+  "product": {
+    "selectVariant": "Select size",
+    "addToCart": "Add to cart",
+    "buyNow": "Buy now",
+    "inStock": "In stock",
+    "lowStock": "Only {{n}} left",
+    "outOfStock": "Out of stock",
+    "sku": "SKU",
+    "description": "Description",
+    "reviews": "{{n}} reviews"
+  },
+  "cart": {
+    "title": "Your cart",
+    "empty": "Your cart is empty",
+    "continueShopping": "Continue shopping",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "tax": "Tax (GST 5%)",
+    "total": "Total",
+    "checkout": "Proceed to checkout",
+    "remove": "Remove",
+    "qty": "Qty"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "shippingAddress": "Shipping address",
+    "fullName": "Full name",
+    "phone": "Phone number",
+    "line1": "Address line 1",
+    "line2": "Address line 2 (optional)",
+    "city": "City",
+    "state": "State",
+    "pincode": "Pincode",
+    "checkPincode": "Check",
+    "serviceable": "Deliverable to this pincode",
+    "notServiceable": "Sorry, we don't deliver here yet",
+    "paymentMethod": "Payment method",
+    "cod": "Cash on Delivery",
+    "razorpay": "Razorpay (Cards, UPI, Netbanking)",
+    "placeOrder": "Place order",
+    "orderPlaced": "Order placed!",
+    "orderCode": "Order code",
+    "downloadInvoice": "Download invoice"
+  },
+  "orders": {
+    "title": "My orders",
+    "code": "Order",
+    "placedOn": "Placed on",
+    "status": "Status",
+    "total": "Total",
+    "viewInvoice": "Invoice",
+    "empty": "No orders yet"
+  },
+  "status": {
+    "PENDING": "Pending",
+    "CONFIRMED": "Confirmed",
+    "PACKED": "Packed",
+    "ASSIGNED": "Assigned",
+    "OUT_FOR_DELIVERY": "Out for delivery",
+    "DELIVERED": "Delivered",
+    "CANCELLED": "Cancelled"
+  },
+  "admin": {
+    "dashboard": "Dashboard",
+    "products": "Products",
+    "orders": "Orders",
+    "inventory": "Inventory",
+    "revenue": "Revenue",
+    "ordersCount": "Orders",
+    "aov": "Avg order value",
+    "lowStock": "Low stock items",
+    "salesTrend": "Sales — last 7 days",
+    "topProducts": "Top products",
+    "assign": "Assign delivery",
+    "exportExcel": "Export Excel",
+    "exportPdf": "Export PDF"
+  },
+  "delivery": {
+    "title": "My deliveries",
+    "empty": "No orders assigned",
+    "markPicked": "Mark packed",
+    "markOut": "Mark out for delivery",
+    "markDelivered": "Mark delivered",
+    "customer": "Customer",
+    "address": "Address",
+    "openMap": "Open map",
+    "callCustomer": "Call customer"
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  },
+  "common": {
+    "loading": "Loading…",
+    "search": "Search products",
+    "language": "Language"
+  }
+}
